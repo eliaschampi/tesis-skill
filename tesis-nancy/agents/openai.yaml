@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tesis de Nancy"
+  short_description: "Tutoría de storytelling y marketing en la UNSAAC"
+  default_prompt: "Usa $tesis-nancy: ¿qué hago ahora con mi tesis? Lee mi PLAN.md."
